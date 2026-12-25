@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.5.2 — 2026-12-25
+
+- chore: bỏ dòng "Báo cáo số liệu" khỏi Nhật ký (v1.5.2)
+  Tab Nhật ký không còn ghi mỗi lần gửi số liệu lên Licensify Hub; việc gửi số liệu không đổi.
+
 ## v1.5.1 — 2026-12-24
 
 - fix: không còn bật cửa sổ cmd khi chạy ffmpeg/ffprobe (v1.5.1)
